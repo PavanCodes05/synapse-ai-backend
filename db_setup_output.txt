@@ -1,0 +1,4 @@
+Error checking/creating database: connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+
+
+Please ensure PostgreSQL is running and credentials in .env are correct.

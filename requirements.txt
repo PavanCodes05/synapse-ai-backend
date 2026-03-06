@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg2-binary
+pydantic
+pydantic-settings
+alembic
+python-dotenv
+langchain
+langchain-core
+langchain-community
+langchain-groq
+langchain-google-genai
+passlib[bcrypt]
+python-jose[cryptography]
+python-multipart
